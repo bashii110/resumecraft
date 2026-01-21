@@ -1,3 +1,4 @@
+
 # ResumeCraft 📄✨
 **Offline AI-Style Resume Builder built with Flutter**
 
@@ -68,4 +69,3 @@ This project is designed to showcase advanced Flutter UI, state management, loca
 ---
 
 ## 🧱 Project Architecture
-
