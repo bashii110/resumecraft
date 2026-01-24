@@ -14,8 +14,29 @@ class Project {
     required this.technologies,
     required this.link,
     this.startDate,
-    this.endDate,   
+    this.endDate,
   });
+
+  // ✅ Add copyWith method
+  Project copyWith({
+    String? id,
+    String? title,
+    String? description,
+    List<String>? technologies,
+    String? link,
+    DateTime? startDate,
+    DateTime? endDate,
+  }) {
+    return Project(
+      id: id ?? this.id,
+      title: title ?? this.title,
+      description: description ?? this.description,
+      technologies: technologies ?? this.technologies,
+      link: link ?? this.link,
+      startDate: startDate ?? this.startDate,
+      endDate: endDate ?? this.endDate,
+    );
+  }
 
   Map<String, dynamic> toJson() => {
     'id': id,
@@ -23,8 +44,8 @@ class Project {
     'description': description,
     'technologies': technologies,
     'link': link,
-    'startDate': startDate?.toIso8601String(), // ✅
-    'endDate': endDate?.toIso8601String(),     // ✅
+    'startDate': startDate?.toIso8601String(),
+    'endDate': endDate?.toIso8601String(),
   };
 
   factory Project.fromJson(Map<String, dynamic> json) => Project(

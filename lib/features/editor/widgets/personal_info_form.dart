@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../resume/models/personal_info.dart';
 import '../../resume/providers/resume_provider.dart';
-import '../../resume/models/resume_model.dart';
 
 class PersonalInfoForm extends ConsumerStatefulWidget {
   const PersonalInfoForm({super.key});

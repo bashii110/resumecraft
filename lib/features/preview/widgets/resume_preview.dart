@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../../resume/models/resume_model.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 class ResumePreview extends StatelessWidget {
   final ResumeModel resume;
@@ -51,6 +52,15 @@ class _MinimalTemplate extends StatelessWidget {
 
   const _MinimalTemplate({required this.resume});
 
+  void _launchUrl(String url) async {
+    if (url.isEmpty) return;
+    final uri = Uri.parse(url.startsWith('http') ? url : 'https://$url');
+    if (await canLaunchUrl(uri)) {
+      await launchUrl(uri);
+    }
+  }
+
+
   @override
   Widget build(BuildContext context) {
     final primaryColor = Color(resume.style.primaryColor);
@@ -82,6 +92,21 @@ class _MinimalTemplate extends StatelessWidget {
                 _ContactInfo(Icons.phone, resume.personalInfo.phone),
               if (resume.personalInfo.location.isNotEmpty)
                 _ContactInfo(Icons.location_on, resume.personalInfo.location),
+              if (resume.personalInfo.linkedin.isNotEmpty)
+                InkWell(
+                  onTap: () => _launchUrl(resume.personalInfo.linkedin),
+                  child: _ContactInfo(Icons.link, 'LinkedIn'),
+                ),
+              if (resume.personalInfo.github.isNotEmpty)
+                InkWell(
+                  onTap: () => _launchUrl(resume.personalInfo.github),
+                  child: _ContactInfo(Icons.code, 'GitHub'),
+                ),
+              if (resume.personalInfo.website.isNotEmpty)
+                InkWell(
+                  onTap: () => _launchUrl(resume.personalInfo.website),
+                  child: const _ContactInfo(Icons.language, 'Portfolio'),
+                ),
             ],
           ),
           if (resume.personalInfo.summary.isNotEmpty) ...[

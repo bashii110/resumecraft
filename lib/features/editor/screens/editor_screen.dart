@@ -4,6 +4,7 @@ import '../../../core/services/pdf_services.dart';
 import '../../preview/screen/customization_screen.dart';
 import '../../resume/providers/resume_provider.dart';
 import '../../resume/models/resume_model.dart';
+import '../widgets/certification_form.dart';
 import '../widgets/experiance_form.dart';
 import '../widgets/personal_info_form.dart';
 import '../widgets/education_form.dart';

@@ -3,7 +3,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import '../../resume/models/education.dart';
 import '../../resume/providers/resume_provider.dart';
-import '../../resume/models/resume_model.dart';
 
 class EducationForm extends ConsumerWidget {
   const EducationForm({super.key});

@@ -13,6 +13,9 @@ dependencies:
   # State Management
   flutter_riverpod: ^2.4.9
 
+  #links
+  url_launcher: ^6.1.10
+
   # Local Storage
   hive: ^2.2.3
   hive_flutter: ^1.1.0
