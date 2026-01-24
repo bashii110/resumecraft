@@ -2,6 +2,9 @@
 # ResumeCraft 📄✨
 **Offline AI-Style Resume Builder built with Flutter**
 
+Check for live demo: 
+https://bashii110.github.io/resumecraft/
+
 ResumeCraft is a modern, fully offline resume builder application developed using **Flutter**.  
 It allows users to create professional resumes with live preview, customizable templates, drag-and-drop sections, and PDF export — all **without any backend or internet connection**.
 
