@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
-import 'package:google_fonts/google_fonts.dart';
-
 import 'core/services/storage_service.dart';
 import 'core/theme/app_theme.dart';
 import 'features/home/screens/home_screen.dart';
